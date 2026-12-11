@@ -18,7 +18,7 @@ Every principle states a design intention. Whether it achieves its aim for learn
 
 ## 5. A calm interface for every nervous system
 *Origin: author, with AI proposals accepted.*
-- **Calm mode** is on when the app opens. It stops flashes, pulses and celebrations and slows the proof animations; one tap turns full motion on. The app also respects the device's reduced-motion setting.
+- **Calm mode** is one tap away. It stops flashes, pulses and celebrations and slows the proof animations. The app also respects the device's reduced-motion setting, so learners who need less motion get it without asking.
 - Drag targets are large and snap to meaningful values, so precise motor control is not a precondition for success.
 - Everything can be done from the keyboard.
 
@@ -43,5 +43,8 @@ Every principle states a design intention. Whether it achieves its aim for learn
 ## 11. Mathematically honest
 *Origin: AI proposal, accepted, and extended by the author.* Where a simple rule has exceptions, the tool shows them rather than hiding them. Examples: a dented polygon breaks the "turns add to 360°" rule (an AI correction to the original brief); some textbooks disagree on how to count a cone's faces, and the author chose to teach that disagreement openly; and the trapezium has two competing definitions, of which the author chose the one learners are examined on. After a mathematical review the author asked for, the proofs that rest on the parallel postulate or the slicing principle say so on screen.
 
-## 12. Honest provenance and modest claims
+## 12. Any way round
+*Origin: author.* Textbooks draw a shape the same way every time, and learners can come to expect it that way round. Here a learner can turn and flip a shape, see it from another side, and keep exploring it, which is meant to invite learning on their own terms. Whether this helps learners recognise shapes in any orientation is a research question, not a claim.
+
+## 13. Honest provenance and modest claims
 *Origin: the privacy rules are the author's; disclosing AI use and keeping claims as hypotheses were AI proposals the author accepted.* AI involvement is disclosed (see [AI_USE.md](AI_USE.md)). Design aims stay hypotheses until they are measured. No learner, school, family or specific locality is identified.
