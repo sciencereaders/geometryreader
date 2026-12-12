@@ -97,6 +97,10 @@ The agenda has two tracks, kept apart because they answer different questions fo
 - **H3 (Track B):** For girls with supervised, time-limited device access, low data cost and the absence of logins and stored data are preconditions for sustained use, not secondary conveniences.
 - **H4 (Track A):** Paired vocabulary improves correct use of formal terms without reducing performance on examination-style questions.
 - **H5 (Track A):** Watching a shape keep its rules while it is stretched, such as a rectangle becoming a square, improves acceptance of inclusive class relationships ("every square is a rectangle") compared with fixed diagrams.
+- **H6 (Track A):** Learners who can turn and flip a right-angled triangle name its hypotenuse, opposite and adjacent sides more accurately in non-standard orientations than learners taught with figures in the textbook's usual orientation.
+  - **The comparison:** for circle theorems (a tangent meets the radius at 90°; the angle in a semicircle is 90°), the effect should be smaller, because a circle looks the same in any orientation.
+  - If turning helps with the triangles but not with the circles, that supports the explanation that it helps where textbook drawings fix one orientation.
+  - It comes from what I have observed in my own teaching, and it is untested.
 
 ## 8. Approach: design-based research
 
