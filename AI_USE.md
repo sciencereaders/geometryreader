@@ -14,7 +14,7 @@ Listed by the contributor roles of the CRediT taxonomy (Brand et al., 2015):
   - manipulation before explanation;
   - proofs that are watched, not recited;
   - formal terms paired with plain language;
-  - one meaning for each colour, and large, forgiving controls, without ever labelling the learner;
+  - one colour for each part of a figure and the words that name it, and large, forgiving controls, without ever labelling the learner;
   - everyday objects as anchors;
   - topics first, curriculum second.
 - **Subject expertise.** Set the mathematical definitions and conventions the tool teaches, including where textbooks disagree: the definition of a trapezium, the kite family, and how to count faces on curved solids, with the disagreement taught openly.

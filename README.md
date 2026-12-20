@@ -24,7 +24,7 @@ Geometry Reader supplies the missing step. The learner moves the figure, sees wh
 - **Any way round.** A right-angled triangle need not sit with its right angle at the bottom left. Learners can turn and flip a shape, see it from another side, and keep working on it: every label stays upright, and the lab points out that every length and angle is unchanged.
 - **A calm interface when wanted.** One tap switches off flashes and pulses and slows the proof animations, and a device set to reduce motion gets the calm version automatically. Drag targets are large and forgiving, and everything works from the keyboard.
 - **Built for constrained devices:**
-  - About 250 KB to download, once.
+  - About 400 KB to download, once, including its typeface.
   - After that, no data is sent or received, and it keeps working offline once loaded. An installable offline version is planned.
 - **Nothing to watch over.** No login, no profile, no tracking. On a shared phone, it keeps no record of the learner.
 - **Rooted in learners' own world.** Every idea is anchored in everyday objects, drawn in-house: a carrom board, a paper kite, a roti.

@@ -13,8 +13,8 @@ Every principle states a design intention. Whether it achieves its aim for learn
 ## 3. Two kinds of language, side by side
 *Origin: author.* Every formal term appears beside a plain-language translation, for example *Supplementary Angles ➔ (180° Flat Runway Pairs)*. Formal terms are where many learners freeze; the pairing lowers that wall while keeping the vocabulary examinations require.
 
-## 4. Each colour has one job
-*Origin: author.* Indigo marks what can be moved, mint marks proofs and truths, amber marks measurements and warnings, and cyan marks vocabulary. A learner never has to work out what a colour means twice. The interface never labels or diagnoses the learner.
+## 4. Each part of a figure has its own colour, and so do its words
+*Origin: author.* Each part of a figure keeps one colour, and the caption, label, value and formula term that name it use the same colour and light up together, so a learner can follow which words belong to which part. Mint still marks what is proved, and colour is never the only signal: every part is also named in words. The interface never labels or diagnoses the learner.
 
 ## 5. A calm interface for every nervous system
 *Origin: author, with AI proposals accepted.*
@@ -28,7 +28,7 @@ Every principle states a design intention. Whether it achieves its aim for learn
 ## 7. Built for shared, low-resource devices
 *Origin: a property of the original build; the gendered-access rationale was stated by the author in October 2026.*
 - The whole application runs in the browser, and the figures are drawn as lightweight vector graphics.
-- After a single download of about 250 KB (compressed), it sends and receives nothing. A session costs no further data, and once the page has loaded it keeps working without a connection.
+- After a single download of about 400 KB (compressed, including its typeface), it sends and receives nothing. A session costs no further data, and once the page has loaded it keeps working without a connection.
 - An installable offline version is planned.
 
 ## 8. No accounts, nothing stored about the learner
