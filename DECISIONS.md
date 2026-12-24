@@ -28,7 +28,7 @@ Every principle states a design intention. Whether it achieves its aim for learn
 ## 7. Built for shared, low-resource devices
 *Origin: a property of the original build; the gendered-access rationale was stated by the author in October 2026.*
 - The whole application runs in the browser, and the figures are drawn as lightweight vector graphics.
-- After a single download of about 400 KB (compressed, including its typeface), it sends and receives nothing. A session costs no further data, and once the page has loaded it keeps working without a connection.
+- After a download of about 430 KB in all (compressed, typefaces included; about 335 KB of it for the first screen), it sends and receives nothing. A session costs no further data, and once the page has loaded it keeps working without a connection.
 - An installable offline version is planned.
 
 ## 8. No accounts, nothing stored about the learner
